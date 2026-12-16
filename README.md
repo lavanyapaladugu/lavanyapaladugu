@@ -25,8 +25,8 @@
 ## 🚀 Projects
 
 ### 🔹 User Management Dashboard
-- React, Tailwind CSS, MockAPI  
-- Authentication + CRUD  
+- React.js, Tailwind CSS, Node.js, Express.js, MongoDB
+- Authentication + Student CRUD
 - Charts using Recharts
 - live (https://capable-kataifi-8a946b.netlify.app/)
 - code (https://github.com/lavanyapaladugu/User-Management-Dashboard-with-Analytics)
